@@ -1,0 +1,19 @@
+{
+  "usuarios": [
+    {
+      "id": "1",
+      "nombre": "Juan Pérez",
+      "correo": "juan@gmail.com",
+      "edad": 22,
+      "ciudad": "Barranquilla"
+    },
+    {
+      "id": "3",
+      "nombre": "Carlos Ramírez",
+      "correo": "carlos@gmail.com",
+      "edad": 30,
+      "ciudad": "Medellín"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
